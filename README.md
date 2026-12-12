@@ -2,7 +2,7 @@
 
 ## Google Lens i CapCut: de la cerca visual a la creació audiovisual
 
-**Autoria:** [Nom i cognoms]  
+**Autoria:** Marga Padilla Donaire
 **Assignatura:** Cultura Digital  
 **Activitat:** PAC3 – Manovich Reloaded  
 **Universitat:** Universitat Oberta de Catalunya (UOC)  
