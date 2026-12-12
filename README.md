@@ -65,7 +65,7 @@
 
 ## 6. Bibliografia i webgrafia
 
-### Bibliografia teòrica
+### Bibliografia teòrica.
 
 - Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 
