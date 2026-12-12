@@ -100,13 +100,46 @@ En definitiva, Google Lens permet observar com la hibridació dels mitjans trans
 
 ## 4. Cas 2: CapCut
 
+### Del llenguatge escrit a la creació audiovisual híbrida
+
 ### 4.1. Contextualització i funcionament
+
+CapCut és una aplicació d'edició audiovisual desenvolupada per ByteDance que permet crear i modificar vídeos mitjançant una interfície accessible per a usuaris sense coneixements professionals d'edició. El programari integra eines de tractament d'imatges, enregistrament sonor, animació, tipografia i intel·ligència artificial.
+
+Entre les seves funcionalitats destaquen la generació automàtica de subtítols, la traducció de continguts audiovisuals i l'edició de vídeo mitjançant transcripcions. Aquestes eines automatitzen processos que tradicionalment requerien la intervenció manual de l'editor.
+
+La popularització d'aquest tipus de programari està vinculada a l'expansió de les xarxes socials i a la necessitat de crear continguts audiovisuals de manera ràpida, accessible i atractiva.
 
 ### 4.2. Anàlisi de la hibridació dels mitjans
 
+Des de la perspectiva de Manovich (2013), CapCut constitueix un exemple d'hibridació perquè integra i fusiona tècniques procedents de diferents mitjans, com el cinema, la fotografia, la música, l'escriptura i l'animació.
+
+Un exemple especialment representatiu és la generació automàtica de subtítols. El programari analitza la veu enregistrada, la transforma en text i sincronitza aquest text amb la seqüència audiovisual. A més, permet modificar-ne la tipografia, el color i l'animació, convertint les paraules en elements visuals dinàmics.
+
+Encara resulta més significativa l'edició de vídeo mitjançant transcripcions. Aquesta funcionalitat permet eliminar fragments del vídeo seleccionant les paraules corresponents del text transcrit (CapCut, s. d.-a). D'aquesta manera, una operació pròpia de l'edició textual es converteix en una eina de muntatge audiovisual.
+
+No es tracta únicament de combinar diferents formats multimèdia, sinó de fusionar les seves tècniques i funcionalitats. Aquesta interdependència entre text, so i vídeo permet generar una nova metodologia de creació audiovisual.
+
 ### 4.3. Tècniques de programari
 
+Seguint la classificació de Manovich, podem identificar dos tipus de tècniques de programari presents en CapCut:
+
+- **Tècniques específiques del mitjà:** reconeixement de veu, aplicació de filtres visuals, ajust del volum, transcripció automàtica i processament d'imatges.
+- **Tècniques independents del mitjà:** seleccionar, copiar, enganxar, eliminar i organitzar fragments de contingut.
+
+La integració d'aquestes tècniques permet treballar amb diferents tipus de dades dins d'un mateix entorn digital. El cas de l'edició mitjançant transcripcions exemplifica com el programari facilita la transferència de tècniques entre mitjans que tradicionalment es consideraven independents.
+
+CapCut també permet relacionar aquesta evolució amb el concepte de remescla digital de Manovich, ja que facilita la reutilització i transformació de continguts audiovisuals.
+
 ### 4.4. Experimentació i reflexió personal
+
+CapCut exemplifica la democratització de la creació audiovisual, ja que facilita l'accés a tècniques d'edició que anteriorment requerien coneixements especialitzats.
+
+L'automatització dels subtítols i del muntatge permet dedicar més temps a les decisions creatives. Tanmateix, el reconeixement automàtic de veu pot generar errors a causa del soroll, els accents o la qualitat de l'enregistrament (CapCut, s. d.-b).
+
+També resulta interessant reflexionar sobre si l'ús generalitzat de plantilles, efectes i animacions pot provocar una homogeneïtzació dels continguts publicats a les xarxes socials.
+
+En definitiva, CapCut mostra com la hibridació dels mitjans transforma els processos creatius i modifica la relació entre l'usuari, el programari i la producció cultural.
 
 ---
 
