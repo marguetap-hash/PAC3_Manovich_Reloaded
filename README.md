@@ -63,10 +63,32 @@
 
 ## 6. Bibliografia i webgrafia
 
+## 6. Bibliografia i webgrafia
+
+### Bibliografia teòrica
+
 - Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
-- Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. UOC.
-- Google Lens: https://lens.google/
-- CapCut: https://www.capcut.com/
+
+- Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. Universitat Oberta de Catalunya.
+
+- Gea Megías, M. (2022). *Herramientas y metodología crowdsourcing per a la participació i creació col·lectiva de coneixement obert*. Universidad de Granada.
+
+### Webgrafia: Google Lens
+
+- [Google Lens. Web oficial](https://lens.google/)
+
+- [Google Lens. Funcionament](https://lens.google/howlensworks/)
+
+### Webgrafia: CapCut
+
+- [CapCut. Web oficial](https://www.capcut.com/)
+
+- [CapCut. Edició de vídeo mitjançant text](https://www.capcut.com/resource/edit-video-with-text)
+
+### Recursos complementaris
+
+- [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca)
+
 
 ## 7. Declaració d'ús de la intel·ligència artificial
 
