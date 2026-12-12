@@ -148,6 +148,13 @@ Un exemple especialment representatiu és la generació automàtica de subtítol
 Encara resulta més significativa l'edició de vídeo mitjançant transcripcions. Aquesta funcionalitat permet eliminar fragments del vídeo seleccionant les paraules corresponents del text transcrit (CapCut, s. d.-a). D'aquesta manera, una operació pròpia de l'edició textual es converteix en una eina de muntatge audiovisual.
 
 No es tracta únicament de combinar diferents formats multimèdia, sinó de fusionar les seves tècniques i funcionalitats. Aquesta interdependència entre text, so i vídeo permet generar una nova metodologia de creació audiovisual.
+<p align="center">
+  <img src="imatges/capcut-02.png" width="800" alt="Generació automàtica de subtítols amb CapCut">
+</p>
+
+*Figura 5. Transformació de la veu en text sincronitzat amb el vídeo mitjançant les tècniques de reconeixement automàtic de CapCut.*
+
+Font: [CapCut. How do I recognise subtitles?](https://www.capcut.com/help/how-to-recognise-subtitles).
 
 ### 4.3. Tècniques de programari
 
