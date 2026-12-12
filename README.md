@@ -56,8 +56,6 @@ Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples conte
 
 ## 3. Cas 1: Google Lens
 
-## 3. Cas 1: Google Lens
-
 ### De la fotografia a la cerca visual intel·ligent
 
 ### 3.1. Contextualització i funcionament
