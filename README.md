@@ -119,7 +119,6 @@ Des del meu punt de vista, aquesta tecnologia facilita l'autonomia de les person
 
 Considero que Google Lens és un exemple representatiu de com la hibridació dels mitjans pot transformar els nostres hàbits quotidians i la manera com ens relacionem amb l'entorn físic.
 
-
 ## 4. Cas 2: CapCut
 
 ### Del llenguatge escrit a la creació audiovisual híbrida
@@ -131,6 +130,14 @@ CapCut és una aplicació d'edició audiovisual desenvolupada per ByteDance que 
 Entre les seves funcionalitats destaquen la generació automàtica de subtítols, la traducció de continguts audiovisuals i l'edició de vídeo mitjançant transcripcions. Aquestes eines automatitzen processos que tradicionalment requerien la intervenció manual de l'editor.
 
 La popularització d'aquest tipus de programari està vinculada a l'expansió de les xarxes socials i a la necessitat de crear continguts audiovisuals de manera ràpida, accessible i atractiva.
+<p align="center">
+  <img src="imatges/capcut-01.png" width="800" alt="Interfície d'edició audiovisual de CapCut">
+</p>
+
+*Figura 4. Interfície de CapCut: integració del vídeo, el text, el so i les tècniques d'edició en un mateix entorn digital.*
+
+Font: [CapCut. How to Edit Videos with Text](https://www.capcut.com/resource/edit-video-with-text).
+
 
 ### 4.2. Anàlisi de la hibridació dels mitjans
 
