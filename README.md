@@ -149,7 +149,6 @@ En definitiva, CapCut mostra com la hibridació dels mitjans transforma els proc
 
 ## 6. Bibliografia i webgrafia
 
-## 6. Bibliografia i webgrafia
 
 ### Bibliografia teòrica
 
@@ -171,9 +170,16 @@ En definitiva, CapCut mostra com la hibridació dels mitjans transforma els proc
 
 ### Webgrafia: CapCut
 
-- CapCut. (s. d.). [CapCut. Web oficial](https://www.capcut.com/).
+- CapCut. (s. d.). [Web oficial de CapCut](https://www.capcut.com/).
 
-- CapCut. (s. d.). [CapCut. Edició de vídeo mitjançant text](https://www.capcut.com/resource/edit-video-with-text).
+- CapCut. (s. d.-a). [How to Edit Videos with Text](https://www.capcut.com/resource/edit-video-with-text).
+
+- CapCut. (s. d.-b). [How Do I Fix Inaccurate Auto-Captions in CapCut?](https://www.capcut.com/help/auto-captions-in-capcut).
+
+- CapCut. (s. d.). [How do I recognise subtitles?](https://www.capcut.com/help/how-to-recognise-subtitles).
+
+- CapCut. (s. d.). [Transcript Editing](https://www.capcut.com/tools/video-transcript-editing).
+
 
 ### Recursos complementaris
 
