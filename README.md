@@ -12,14 +12,14 @@
 
 ## Índex
 
-1. Introducció
-2. Marc teòric: la hibridació segons Lev Manovich
-3. Cas 1: Google Lens
-4. Cas 2: CapCut
-5. Conclusions
-6. Bibliografia i webgrafia
-7. Declaració d'ús de la intel·ligència artificial
-8. Llicència
+1. [Introducció](#1-introducció)
+2. [Marc teòric: la hibridació segons Lev Manovich](#2-marc-teòric-la-hibridació-segons-lev-manovich)
+3. [Cas 1: Google Lens](#3-cas-1-google-lens)
+4. [Cas 2: CapCut](#4-cas-2-capcut)
+5. [Conclusions](#5-conclusions)
+6. [Bibliografia i webgrafia](#6-bibliografia-i-webgrafia)
+7. [Declaració d'ús de la intel·ligència artificial](#7-declaració-dús-de-la-intelligència-artificial)
+8. [Llicència](#8-llicència)
 
 ---
 
@@ -33,11 +33,13 @@ El primer transforma la fotografia en una eina interactiva de cerca i interpreta
 
 L'objectiu d'aquest assaig és analitzar com aquestes dues aplicacions exemplifiquen el concepte d'hibridació de Manovich i reflexionar sobre el paper del programari en la transformació dels nostres hàbits, les pràctiques creatives i la cultura digital contemporània.
 
+---
+
 ## 2. Marc teòric: la hibridació segons Lev Manovich
 
 En el llibre *El software toma el mando* (2013), Lev Manovich analitza com el programari ha transformat els mitjans de comunicació i les pràctiques culturals. L'autor considera l'ordinador un metamitjà, és a dir, un entorn capaç d'integrar diferents mitjans i oferir noves possibilitats de creació, manipulació i interacció.
 
-Per comprendre aquesta transformació, cal distingir tres conceptes fonamentals: la remediació, el multimèdia i la hibridació.
+Per comprendre aquesta transformació, cal distingir tres conceptes fonamentals:
 
 - **Remediació:** procés mitjançant el qual els mitjans existents es transformen i incorporen noves funcionalitats en un altre entorn. Un exemple seria l'evolució de la fotografia analògica cap a la fotografia digital.
 - **Multimèdia:** combinació de diferents mitjans, com ara text, imatge, so i vídeo, dins d'un mateix entorn digital.
@@ -52,7 +54,9 @@ Manovich també diferencia dos tipus de tècniques de programari:
 
 La combinació d'aquestes tècniques facilita la creació de mitjans híbrids i permet superar les fronteres tradicionals entre la fotografia, el text, el so i el vídeo.
 
-Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples contemporanis que permeten observar com el programari no només modifica els mitjans existents, sinó que també transforma les seves funcionalitats i la manera com
+Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples contemporanis que permeten observar com el programari no només modifica els mitjans existents, sinó que també transforma les seves funcionalitats i la manera com els usuaris interactuen amb els continguts digitals.
+
+---
 
 ## 3. Cas 1: Google Lens
 
@@ -60,19 +64,19 @@ Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples conte
 
 ### 3.1. Contextualització i funcionament
 
-Google Lens és una eina desenvolupada per Google que permet obtenir informació sobre l'entorn a través de la càmera d'un dispositiu mòbil o d'una imatge digital. Mitjançant tècniques de reconeixement visual i intel·ligència artificial, l'aplicació permet identificar objectes, reconèixer plantes, traduir textos i localitzar productes.
+Google Lens és una eina desenvolupada per Google que permet obtenir informació sobre l'entorn a través de la càmera d'un dispositiu mòbil o d'una imatge digital. Mitjançant tècniques de reconeixement visual i intel·ligència artificial, l'aplicació permet identificar objectes, reconèixer plantes, traduir textos i localitzar productes (Wang, 2023).
 
-L'octubre de 2024, Google va anunciar noves funcionalitats que incorporaven la possibilitat de combinar imatges, vídeo i preguntes formulades oralment, ampliant així les possibilitats de la cerca multimodal (Reid, 2024).
+L'octubre de 2024, Google va anunciar noves funcionalitats que incorporaven la possibilitat de combinar imatges, vídeo i preguntes formulades oralment, ampliant així les possibilitats de la cerca multimodal (Reid, 2024; Thompson, 2024).
 
 Aquesta evolució representa un canvi respecte als cercadors tradicionals, ja que l'usuari no necessita descriure exclusivament amb paraules allò que vol trobar, sinó que pot utilitzar directament la informació visual del seu entorn.
+
 <p align="center">
   <img src="imatges/google-lens-01.png" width="500" alt="Identificació d'una planta amb Google Lens">
 </p>
 
 *Figura 1. Identificació d'una planta mitjançant el reconeixement visual de Google Lens.*
 
-Font: [Google (2023). 8 ways Google Lens can help make your life easier](https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/).
-
+Font: [Wang, L. (2023). 8 ways Google Lens can help make your life easier. Google.](https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/)
 
 ### 3.2. Anàlisi de la hibridació dels mitjans
 
@@ -80,9 +84,10 @@ Des de la perspectiva de Manovich (2013), Google Lens constitueix un exemple d'h
 
 La fotografia, tradicionalment destinada a capturar i representar la realitat, es converteix en una eina de consulta. Al mateix temps, el cercador deixa de dependre exclusivament del llenguatge escrit i incorpora la capacitat d'interpretar continguts visuals.
 
-Un exemple especialment representatiu és la traducció de textos mitjançant la càmera. El programari identifica els caràcters presents en una imatge, en tradueix el contingut i representa visualment el resultat sobre la imatge original. D'aquesta manera, es fusionen la fotografia, el llenguatge escrit i la traducció automàtica.
+Un exemple especialment representatiu és la traducció de textos mitjançant la càmera. El programari identifica els caràcters presents en una imatge, en tradueix el contingut i representa visualment el resultat sobre la imatge original. D'aquesta manera, es fusionen la fotografia, el llenguatge escrit i la traducció automàtica (Wang, 2023).
 
 No es tracta, per tant, d'una simple combinació multimèdia, sinó d'una integració funcional en què cada mitjà intervé en el funcionament dels altres. Aquesta característica coincideix amb el concepte d'hibridació exposat per Adell Español (2024, p. 4).
+
 <p align="center">
   <img src="imatges/google-lens-02.png" width="500" alt="Traducció de text sobre una imatge amb Google Lens">
 </p>
@@ -93,14 +98,16 @@ Font: [Google Lens. Web oficial](https://lens.google/).
 
 ### 3.3. Tècniques de programari
 
-Seguint la classificació de Manovich, podem identificar dos tipus de tècniques de programari presents en Google Lens:
+Seguint la classificació de Manovich (2013) i Adell Español (2024, pp. 11-12), podem identificar dos tipus de tècniques de programari presents en Google Lens:
 
 - **Tècniques específiques del mitjà:** el reconeixement òptic de caràcters (OCR), la detecció d'objectes, el processament d'imatges i el reconeixement de veu.
+
 - **Tècniques independents del mitjà:** la selecció, la còpia, la cerca, la classificació de dades i l'accés a informació mitjançant enllaços.
 
 La integració d'aquestes tècniques permet establir connexions entre diferents tipus de dades. El programari transforma la informació visual en elements interpretables i els relaciona amb altres continguts disponibles a Internet.
 
 Google Lens exemplifica així el concepte de l'ordinador com a metamitjà, capaç d'integrar i transformar les tècniques pròpies de diferents mitjans dins d'un mateix entorn digital.
+
 <p align="center">
   <img src="imatges/google-lens-03.png" width="600" alt="Cerca multimodal amb vídeo i veu mitjançant Google Lens">
 </p>
@@ -111,13 +118,15 @@ Font: [Reid, E. (2024). Ask questions in new ways with AI in Search. Google.](ht
 
 ### 3.4. Experimentació i reflexió personal
 
-Un exemple pràctic que permet observar aquesta hibridació és la traducció de la carta d'un restaurant durant un viatge a l'estranger. En enfocar amb la càmera del mòbil un menú escrit en un idioma desconegut, Google Lens permet visualitzar-ne la traducció directament sobre la imatge original, sense necessitat de transcriure el text ni consultar un diccionari.
+Un exemple pràctic hipotètic que permet observar aquesta hibridació és la traducció de la carta d'un restaurant durant un viatge a l'estranger. En enfocar amb la càmera del mòbil un menú escrit en un idioma desconegut, Google Lens permet visualitzar-ne la traducció directament sobre la imatge original, sense necessitat de transcriure el text ni consultar un diccionari (Wang, 2023).
 
 El que més em crida l'atenció d'aquesta funcionalitat és com una acció tan quotidiana com fer una fotografia es converteix en una experiència interactiva d'accés a la informació. La fotografia, el llenguatge escrit i la traducció automàtica deixen de funcionar de manera independent.
 
 Des del meu punt de vista, aquesta tecnologia facilita l'autonomia de les persones i ajuda a superar barreres lingüístiques. Tanmateix, també em plantejo fins a quin punt podem confiar en les interpretacions del programari, especialment quan es produeixen errors de traducció o de reconeixement visual.
 
 Considero que Google Lens és un exemple representatiu de com la hibridació dels mitjans pot transformar els nostres hàbits quotidians i la manera com ens relacionem amb l'entorn físic.
+
+---
 
 ## 4. Cas 2: CapCut
 
@@ -127,9 +136,10 @@ Considero que Google Lens és un exemple representatiu de com la hibridació del
 
 CapCut és una aplicació d'edició audiovisual desenvolupada per ByteDance que permet crear i modificar vídeos mitjançant una interfície accessible per a usuaris sense coneixements professionals d'edició. El programari integra eines de tractament d'imatges, enregistrament sonor, animació, tipografia i intel·ligència artificial.
 
-Entre les seves funcionalitats destaquen la generació automàtica de subtítols, la traducció de continguts audiovisuals i l'edició de vídeo mitjançant transcripcions. Aquestes eines automatitzen processos que tradicionalment requerien la intervenció manual de l'editor.
+Entre les seves funcionalitats destaquen la generació automàtica de subtítols, la traducció de continguts audiovisuals i l'edició de vídeo mitjançant transcripcions. Aquestes eines automatitzen processos que tradicionalment requerien la intervenció manual de l'editor (CapCut, s. d.-b, s. d.-c).
 
 La popularització d'aquest tipus de programari està vinculada a l'expansió de les xarxes socials i a la necessitat de crear continguts audiovisuals de manera ràpida, accessible i atractiva.
+
 <p align="center">
   <img src="imatges/capcut-01.png" width="800" alt="Interfície d'edició audiovisual de CapCut">
 </p>
@@ -138,16 +148,16 @@ La popularització d'aquest tipus de programari està vinculada a l'expansió de
 
 Font: [CapCut. How to Edit Videos with Text](https://www.capcut.com/resource/edit-video-with-text).
 
-
 ### 4.2. Anàlisi de la hibridació dels mitjans
 
 Des de la perspectiva de Manovich (2013), CapCut constitueix un exemple d'hibridació perquè integra i fusiona tècniques procedents de diferents mitjans, com el cinema, la fotografia, la música, l'escriptura i l'animació.
 
-Un exemple especialment representatiu és la generació automàtica de subtítols. El programari analitza la veu enregistrada, la transforma en text i sincronitza aquest text amb la seqüència audiovisual. A més, permet modificar-ne la tipografia, el color i l'animació, convertint les paraules en elements visuals dinàmics.
+Un exemple especialment representatiu és la generació automàtica de subtítols. El programari analitza la veu enregistrada, la transforma en text i sincronitza aquest text amb la seqüència audiovisual. A més, permet modificar-ne la tipografia, el color i l'animació, convertint les paraules en elements visuals dinàmics (CapCut, s. d.-b).
 
-Encara resulta més significativa l'edició de vídeo mitjançant transcripcions. Aquesta funcionalitat permet eliminar fragments del vídeo seleccionant les paraules corresponents del text transcrit (CapCut, s. d.-a). D'aquesta manera, una operació pròpia de l'edició textual es converteix en una eina de muntatge audiovisual.
+Encara resulta més significativa l'edició de vídeo mitjançant transcripcions. Aquesta funcionalitat permet eliminar fragments del vídeo seleccionant les paraules corresponents del text transcrit (CapCut, s. d.-c). D'aquesta manera, una operació pròpia de l'edició textual es converteix en una eina de muntatge audiovisual.
 
 No es tracta únicament de combinar diferents formats multimèdia, sinó de fusionar les seves tècniques i funcionalitats. Aquesta interdependència entre text, so i vídeo permet generar una nova metodologia de creació audiovisual.
+
 <p align="center">
   <img src="imatges/capcut-02.png" width="800" alt="Generació automàtica de subtítols amb CapCut">
 </p>
@@ -158,14 +168,16 @@ Font: [CapCut. How do I recognise subtitles?](https://www.capcut.com/help/how-to
 
 ### 4.3. Tècniques de programari
 
-Seguint la classificació de Manovich, podem identificar dos tipus de tècniques de programari presents en CapCut:
+Seguint la classificació de Manovich (2013) i Adell Español (2024, pp. 11-12), podem identificar dos tipus de tècniques de programari presents en CapCut:
 
 - **Tècniques específiques del mitjà:** reconeixement de veu, aplicació de filtres visuals, ajust del volum, transcripció automàtica i processament d'imatges.
+
 - **Tècniques independents del mitjà:** seleccionar, copiar, enganxar, eliminar i organitzar fragments de contingut.
 
 La integració d'aquestes tècniques permet treballar amb diferents tipus de dades dins d'un mateix entorn digital. El cas de l'edició mitjançant transcripcions exemplifica com el programari facilita la transferència de tècniques entre mitjans que tradicionalment es consideraven independents.
 
-CapCut també permet relacionar aquesta evolució amb el concepte de remescla digital de Manovich, ja que facilita la reutilització i transformació de continguts audiovisuals.
+CapCut també permet relacionar aquesta evolució amb el concepte de remescla digital de Manovich (2013), ja que facilita la reutilització i transformació de continguts audiovisuals.
+
 <p align="center">
   <img src="imatges/capcut-03.png" width="800" alt="Edició de vídeo mitjançant transcripcions amb CapCut">
 </p>
@@ -176,7 +188,7 @@ Font: [CapCut. Transcript Editing](https://www.capcut.com/tools/video-transcript
 
 ### 4.4. Experimentació i reflexió personal
 
-Un exemple pràctic que permet observar aquesta hibridació és la creació d'un vídeo breu explicant una activitat quotidiana, com preparar una recepta de cuina. Mitjançant CapCut, es poden generar automàticament els subtítols a partir de la veu enregistrada, modificar-ne el color i la tipografia i incorporar animacions sincronitzades amb les paraules.
+Un exemple pràctic hipotètic que permet observar aquesta hibridació és la creació d'un vídeo breu explicant una activitat quotidiana, com preparar una recepta de cuina. Mitjançant CapCut, es poden generar automàticament els subtítols a partir de la veu enregistrada, modificar-ne el color i la tipografia i incorporar animacions sincronitzades amb les paraules (CapCut, s. d.-b).
 
 El que més em crida l'atenció d'aquesta funcionalitat és com una acció tan senzilla com parlar davant de la càmera pot generar simultàniament contingut sonor, textual i visual. Aquests mitjans deixen de funcionar de manera independent i passen a formar part d'un mateix procés creatiu.
 
@@ -202,15 +214,15 @@ Tanmateix, aquesta transformació també planteja nous reptes relacionats amb la
 
 En definitiva, Google Lens i CapCut exemplifiquen com el programari no és únicament una eina tecnològica, sinó també un agent de transformació cultural que redefineix la manera com percebem, interpretem i creem la realitat digital. Les aportacions de Manovich constitueixen, per tant, un marc teòric rellevant per comprendre aquesta evolució i els reptes que planteja.
 
+---
+
 ## 6. Bibliografia i webgrafia
 
 ### Bibliografia teòrica
 
-- Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
-
 - Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. Universitat Oberta de Catalunya. PID_00297587.
 
-- Gea Megías, M. (2022). *Herramientas y metodología crowdsourcing per a la participació i creació col·lectiva de coneixement obert*. Universidad de Granada.
+- Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 
 ### Webgrafia: Google Lens
 
@@ -236,22 +248,27 @@ En definitiva, Google Lens i CapCut exemplifiquen com el programari no és únic
 
 ### Recursos complementaris
 
+- Gea Megías, M. (2022). *Herramientas y metodología crowdsourcing per a la participació i creació col·lectiva de coneixement obert*. Universidad de Granada.
+
 - Creative Commons. (s. d.). [Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
 
 ### Fonts dels recursos gràfics
 
 Les figures incorporades en aquest treball corresponen a captures de les demostracions i dels materials documentals de Google Lens i CapCut. La procedència de cada imatge s'indica en el peu de figura corresponent.
 
-Els recursos gràfics de tercers mantenen els seus drets i llicències originals.
+Els recursos gràfics de tercers no queden inclosos en la llicència Creative Commons d'aquest treball.
 
-
+---
 
 ## 7. Declaració d'ús de la intel·ligència artificial
 
 [Pendent de completar segons l'ús real de la IA]
 
+---
+
 ## 8. Llicència
 
-Les aportacions originals d'aquest treball es comparteixen sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
+Les aportacions originals sobre les quals l'autora disposa dels drets necessaris es comparteixen sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
 
-Els materials de tercers mantenen les seves llicències originals.
+Els materials de tercers mantenen els seus drets i llicències originals.
+
