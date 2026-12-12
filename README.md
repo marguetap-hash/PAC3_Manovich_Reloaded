@@ -74,7 +74,6 @@ Aquesta evolució representa un canvi respecte als cercadors tradicionals, ja qu
 Font: [Google (2023). 8 ways Google Lens can help make your life easier](https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/).
 
 
-
 ### 3.2. Anàlisi de la hibridació dels mitjans
 
 Des de la perspectiva de Manovich (2013), Google Lens constitueix un exemple d'hibridació perquè fusiona les funcionalitats de diferents mitjans i genera una nova manera d'interactuar amb la informació.
@@ -84,6 +83,13 @@ La fotografia, tradicionalment destinada a capturar i representar la realitat, e
 Un exemple especialment representatiu és la traducció de textos mitjançant la càmera. El programari identifica els caràcters presents en una imatge, en tradueix el contingut i representa visualment el resultat sobre la imatge original. D'aquesta manera, es fusionen la fotografia, el llenguatge escrit i la traducció automàtica.
 
 No es tracta, per tant, d'una simple combinació multimèdia, sinó d'una integració funcional en què cada mitjà intervé en el funcionament dels altres. Aquesta característica coincideix amb el concepte d'hibridació exposat per Adell Español (2024, p. 4).
+<p align="center">
+  <img src="imatges/google-lens-02.png" width="500" alt="Traducció de text sobre una imatge amb Google Lens">
+</p>
+
+*Figura 2. Hibridació entre fotografia, llenguatge escrit i traducció automàtica mitjançant Google Lens.*
+
+Font: [Google Lens. Web oficial](https://lens.google/).
 
 ### 3.3. Tècniques de programari
 
