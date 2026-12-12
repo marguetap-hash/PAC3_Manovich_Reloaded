@@ -58,14 +58,46 @@ Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples conte
 
 ## 3. Cas 1: Google Lens
 
+### De la fotografia a la cerca visual intel·ligent
+
 ### 3.1. Contextualització i funcionament
+
+Google Lens és una eina desenvolupada per Google que permet obtenir informació sobre l'entorn a través de la càmera d'un dispositiu mòbil o d'una imatge digital. Mitjançant tècniques de reconeixement visual i intel·ligència artificial, l'aplicació permet identificar objectes, reconèixer plantes, traduir textos i localitzar productes.
+
+L'octubre de 2024, Google va anunciar noves funcionalitats que incorporaven la possibilitat de combinar imatges, vídeo i preguntes formulades oralment, ampliant així les possibilitats de la cerca multimodal (Reid, 2024).
+
+Aquesta evolució representa un canvi respecte als cercadors tradicionals, ja que l'usuari no necessita descriure exclusivament amb paraules allò que vol trobar, sinó que pot utilitzar directament la informació visual del seu entorn.
 
 ### 3.2. Anàlisi de la hibridació dels mitjans
 
+Des de la perspectiva de Manovich (2013), Google Lens constitueix un exemple d'hibridació perquè fusiona les funcionalitats de diferents mitjans i genera una nova manera d'interactuar amb la informació.
+
+La fotografia, tradicionalment destinada a capturar i representar la realitat, es converteix en una eina de consulta. Al mateix temps, el cercador deixa de dependre exclusivament del llenguatge escrit i incorpora la capacitat d'interpretar continguts visuals.
+
+Un exemple especialment representatiu és la traducció de textos mitjançant la càmera. El programari identifica els caràcters presents en una imatge, en tradueix el contingut i representa visualment el resultat sobre la imatge original. D'aquesta manera, es fusionen la fotografia, el llenguatge escrit i la traducció automàtica.
+
+No es tracta, per tant, d'una simple combinació multimèdia, sinó d'una integració funcional en què cada mitjà intervé en el funcionament dels altres. Aquesta característica coincideix amb el concepte d'hibridació exposat per Adell Español (2024, p. 4).
+
 ### 3.3. Tècniques de programari
+
+Seguint la classificació de Manovich, podem identificar dos tipus de tècniques de programari presents en Google Lens:
+
+- **Tècniques específiques del mitjà:** el reconeixement òptic de caràcters (OCR), la detecció d'objectes, el processament d'imatges i el reconeixement de veu.
+- **Tècniques independents del mitjà:** la selecció, la còpia, la cerca, la classificació de dades i l'accés a informació mitjançant enllaços.
+
+La integració d'aquestes tècniques permet establir connexions entre diferents tipus de dades. El programari transforma la informació visual en elements interpretables i els relaciona amb altres continguts disponibles a Internet.
+
+Google Lens exemplifica així el concepte de l'ordinador com a metamitjà, capaç d'integrar i transformar les tècniques pròpies de diferents mitjans dins d'un mateix entorn digital.
 
 ### 3.4. Experimentació i reflexió personal
 
+Google Lens ofereix nombroses possibilitats en situacions quotidianes, com ara traduir la carta d'un restaurant durant un viatge, identificar un objecte desconegut o buscar informació sobre una obra d'art.
+
+La seva aportació més significativa és la transformació de la manera com accedim al coneixement. La cerca d'informació esdevé una experiència més visual, immediata i vinculada al nostre entorn físic.
+
+Tanmateix, aquesta tecnologia també planteja qüestions relacionades amb la privacitat, la fiabilitat dels resultats i la dependència dels algorismes. La interpretació que ofereix el programari no sempre és exacta ni neutral.
+
+En definitiva, Google Lens permet observar com la hibridació dels mitjans transforma no només les eines digitals, sinó també els nostres hàbits i la manera com interpretem la realitat.
 
 
 ## 4. Cas 2: CapCut
