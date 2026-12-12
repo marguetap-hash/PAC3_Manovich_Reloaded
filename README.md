@@ -25,7 +25,13 @@
 
 ## 1. Introducció
 
-[Pendent de desenvolupar]
+L'evolució de les tecnologies digitals ha transformat profundament la manera com ens comuniquem, accedim a la informació i creem continguts. En aquest procés, el programari ha adquirit un paper fonamental, ja que ha permès no només digitalitzar els mitjans tradicionals, sinó també combinar i fusionar les seves tècniques i funcionalitats per donar lloc a noves experiències digitals.
+
+A partir dels plantejaments de Lev Manovich exposats a *El software toma el mando* (2013), aquest treball analitza dos casos d'hibridació presents en la nostra vida quotidiana: Google Lens i CapCut.
+
+El primer transforma la fotografia en una eina interactiva de cerca i interpretació de la realitat, mentre que el segon integra el llenguatge audiovisual, el text, el so i la intel·ligència artificial en un mateix procés creatiu.
+
+L'objectiu d'aquest assaig és analitzar com aquestes dues aplicacions exemplifiquen el concepte d'hibridació de Manovich i reflexionar sobre el paper del programari en la transformació dels nostres hàbits, les pràctiques creatives i la cultura digital contemporània.
 
 ## 2. Marc teòric: la hibridació segons Lev Manovich
 
