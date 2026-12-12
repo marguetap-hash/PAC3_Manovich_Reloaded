@@ -35,9 +35,24 @@ L'objectiu d'aquest assaig és analitzar com aquestes dues aplicacions exemplifi
 
 ## 2. Marc teòric: la hibridació segons Lev Manovich
 
-[Pendent de desenvolupar]
+En el llibre *El software toma el mando* (2013), Lev Manovich analitza com el programari ha transformat els mitjans de comunicació i les pràctiques culturals. L'autor considera l'ordinador un metamitjà, és a dir, un entorn capaç d'integrar diferents mitjans i oferir noves possibilitats de creació, manipulació i interacció.
 
----
+Per comprendre aquesta transformació, cal distingir tres conceptes fonamentals: la remediació, el multimèdia i la hibridació.
+
+- **Remediació:** procés mitjançant el qual els mitjans existents es transformen i incorporen noves funcionalitats en un altre entorn. Un exemple seria l'evolució de la fotografia analògica cap a la fotografia digital.
+- **Multimèdia:** combinació de diferents mitjans, com ara text, imatge, so i vídeo, dins d'un mateix entorn digital.
+- **Hibridació:** fusió de diferents mitjans i de les seves tècniques, que dona lloc a noves formes d'expressió i interacció que van més enllà de la simple coexistència de formats.
+
+Tal com explica Adell Español (2024, p. 4), la hibridació implica una integració dels mitjans que permet generar experiències noves gràcies a la seva interacció.
+
+Manovich també diferencia dos tipus de tècniques de programari:
+
+- **Tècniques específiques del mitjà:** operacions vinculades a un tipus concret de dades, com aplicar un filtre a una fotografia o reconèixer la veu en un enregistrament sonor.
+- **Tècniques independents del mitjà:** operacions que es poden aplicar a diferents tipus de dades, com seleccionar, copiar, enganxar o cercar (Adell Español, 2024, pp. 11-12).
+
+La combinació d'aquestes tècniques facilita la creació de mitjans híbrids i permet superar les fronteres tradicionals entre la fotografia, el text, el so i el vídeo.
+
+Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples contemporanis que permeten observar com el programari no només modifica els mitjans existents, sinó que també transforma les seves funcionalitats i la manera com
 
 ## 3. Cas 1: Google Lens
 
