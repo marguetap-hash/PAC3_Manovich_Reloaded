@@ -214,30 +214,36 @@ En definitiva, Google Lens i CapCut exemplifiquen com el programari no és únic
 
 ### Webgrafia: Google Lens
 
-- Google. (s. d.). [Google Lens. Web oficial](https://lens.google/).
-
-- Google. (s. d.). [Google Lens. Funcionament](https://lens.google/howlensworks/).
+- Google. (s. d.). [Google Lens: Busca lo que ves](https://lens.google/intl/es/).
 
 - Reid, E. (2024, 3 d'octubre). [Ask questions in new ways with AI in Search](https://blog.google/products-and-platforms/products/search/google-search-lens-october-2024-updates/). Google.
 
 - Thompson, Z. (2024, 3 d'octubre). [How to use Google Lens to ask questions out loud about what you see](https://blog.google/products-and-platforms/products/search/google-lens-voice-search/). Google.
 
+- Wang, L. (2023, 14 de juny). [8 ways Google Lens can help make your life easier](https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/). Google.
+
 ### Webgrafia: CapCut
 
-- CapCut. (s. d.). [Web oficial de CapCut](https://www.capcut.com/).
+- CapCut. (s. d.-a). [How Do I Fix Inaccurate Auto-Captions in CapCut?](https://www.capcut.com/help/auto-captions-in-capcut).
 
-- CapCut. (s. d.-a). [How to Edit Videos with Text](https://www.capcut.com/resource/edit-video-with-text).
+- CapCut. (s. d.-b). [How do I recognise subtitles?](https://www.capcut.com/help/how-to-recognise-subtitles).
 
-- CapCut. (s. d.-b). [How Do I Fix Inaccurate Auto-Captions in CapCut?](https://www.capcut.com/help/auto-captions-in-capcut).
+- CapCut. (s. d.-c). [How to Edit Videos with Text](https://www.capcut.com/resource/edit-video-with-text).
 
-- CapCut. (s. d.). [How do I recognise subtitles?](https://www.capcut.com/help/how-to-recognise-subtitles).
+- CapCut. (s. d.-d). [Transcript Editing](https://www.capcut.com/tools/video-transcript-editing).
 
-- CapCut. (s. d.). [Transcript Editing](https://www.capcut.com/tools/video-transcript-editing).
-
+- CapCut. (s. d.-e). [Web oficial de CapCut](https://www.capcut.com/).
 
 ### Recursos complementaris
 
-- Creative Commons. (s. d.). [Llicència Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
+- Creative Commons. (s. d.). [Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
+
+### Fonts dels recursos gràfics
+
+Les figures incorporades en aquest treball corresponen a captures de les demostracions i dels materials documentals de Google Lens i CapCut. La procedència de cada imatge s'indica en el peu de figura corresponent.
+
+Els recursos gràfics de tercers mantenen els seus drets i llicències originals.
+
 
 
 ## 7. Declaració d'ús de la intel·ligència artificial
