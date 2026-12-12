@@ -1,2 +1,79 @@
-# MPD_CD_PAC3
-PAC3 Cultura Digital UOC. Anàlisi de dos casos d'hibridació segons Lev Manovich: Google Lens i CapCut.
+# Manovich Reloaded: noves formes d'hibridació en la cultura digital quotidiana
+
+## Google Lens i CapCut: de la cerca visual a la creació audiovisual
+
+**Autoria:** [Nom i cognoms]  
+**Assignatura:** Cultura Digital  
+**Activitat:** PAC3 – Manovich Reloaded  
+**Universitat:** Universitat Oberta de Catalunya (UOC)  
+**Curs acadèmic:** 2026-2027
+
+---
+
+## Índex
+
+1. Introducció
+2. Marc teòric: la hibridació segons Lev Manovich
+3. Cas 1: Google Lens
+4. Cas 2: CapCut
+5. Conclusions
+6. Bibliografia i webgrafia
+7. Declaració d'ús de la intel·ligència artificial
+8. Llicència
+
+---
+
+## 1. Introducció
+
+[Pendent de desenvolupar]
+
+## 2. Marc teòric: la hibridació segons Lev Manovich
+
+[Pendent de desenvolupar]
+
+---
+
+## 3. Cas 1: Google Lens
+
+### 3.1. Contextualització i funcionament
+
+### 3.2. Anàlisi de la hibridació dels mitjans
+
+### 3.3. Tècniques de programari
+
+### 3.4. Experimentació i reflexió personal
+
+---
+
+## 4. Cas 2: CapCut
+
+### 4.1. Contextualització i funcionament
+
+### 4.2. Anàlisi de la hibridació dels mitjans
+
+### 4.3. Tècniques de programari
+
+### 4.4. Experimentació i reflexió personal
+
+---
+
+## 5. Conclusions
+
+[Pendent de desenvolupar]
+
+## 6. Bibliografia i webgrafia
+
+- Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
+- Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. UOC.
+- Google Lens: https://lens.google/
+- CapCut: https://www.capcut.com/
+
+## 7. Declaració d'ús de la intel·ligència artificial
+
+[Pendent de completar segons l'ús real de la IA]
+
+## 8. Llicència
+
+Les aportacions originals d'aquest treball es comparteixen sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
+
+Els materials de tercers mantenen les seves llicències originals.
