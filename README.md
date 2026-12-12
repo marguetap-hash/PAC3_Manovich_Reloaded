@@ -166,6 +166,13 @@ Seguint la classificació de Manovich, podem identificar dos tipus de tècniques
 La integració d'aquestes tècniques permet treballar amb diferents tipus de dades dins d'un mateix entorn digital. El cas de l'edició mitjançant transcripcions exemplifica com el programari facilita la transferència de tècniques entre mitjans que tradicionalment es consideraven independents.
 
 CapCut també permet relacionar aquesta evolució amb el concepte de remescla digital de Manovich, ja que facilita la reutilització i transformació de continguts audiovisuals.
+<p align="center">
+  <img src="imatges/capcut-03.png" width="800" alt="Edició de vídeo mitjançant transcripcions amb CapCut">
+</p>
+
+*Figura 6. Hibridació entre les tècniques d'edició textual i audiovisual: la modificació de la transcripció permet eliminar fragments del vídeo.*
+
+Font: [CapCut. Transcript Editing](https://www.capcut.com/tools/video-transcript-editing).
 
 ### 4.4. Experimentació i reflexió personal
 
