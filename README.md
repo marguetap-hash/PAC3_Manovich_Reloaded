@@ -133,13 +133,15 @@ CapCut també permet relacionar aquesta evolució amb el concepte de remescla di
 
 ### 4.4. Experimentació i reflexió personal
 
-CapCut exemplifica la democratització de la creació audiovisual, ja que facilita l'accés a tècniques d'edició que anteriorment requerien coneixements especialitzats.
+Un exemple pràctic que permet observar aquesta hibridació és la creació d'un vídeo breu explicant una activitat quotidiana, com preparar una recepta de cuina. Mitjançant CapCut, es poden generar automàticament els subtítols a partir de la veu enregistrada, modificar-ne el color i la tipografia i incorporar animacions sincronitzades amb les paraules.
 
-L'automatització dels subtítols i del muntatge permet dedicar més temps a les decisions creatives. Tanmateix, el reconeixement automàtic de veu pot generar errors a causa del soroll, els accents o la qualitat de l'enregistrament (CapCut, s. d.-b).
+El que més em crida l'atenció d'aquesta funcionalitat és com una acció tan senzilla com parlar davant de la càmera pot generar simultàniament contingut sonor, textual i visual. Aquests mitjans deixen de funcionar de manera independent i passen a formar part d'un mateix procés creatiu.
 
-També resulta interessant reflexionar sobre si l'ús generalitzat de plantilles, efectes i animacions pot provocar una homogeneïtzació dels continguts publicats a les xarxes socials.
+Des del meu punt de vista, aquesta tecnologia facilita considerablement la creació de continguts audiovisuals a persones que no tenen coneixements professionals d'edició. Tanmateix, considero que l'automatització no hauria de substituir la creativitat personal, sinó complementar-la.
 
-En definitiva, CapCut mostra com la hibridació dels mitjans transforma els processos creatius i modifica la relació entre l'usuari, el programari i la producció cultural.
+També em plantejo si l'ús generalitzat de les mateixes plantilles, tipografies i animacions pot provocar que els continguts de les xarxes socials siguin cada vegada més semblants entre ells.
+
+En definitiva, CapCut exemplifica com la hibridació dels mitjans transforma els processos creatius i redefineix el paper de l'usuari com a productor de continguts digitals.
 
 ---
 
