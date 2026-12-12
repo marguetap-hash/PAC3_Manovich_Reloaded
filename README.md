@@ -65,11 +65,14 @@ Google Lens és una eina desenvolupada per Google que permet obtenir informació
 L'octubre de 2024, Google va anunciar noves funcionalitats que incorporaven la possibilitat de combinar imatges, vídeo i preguntes formulades oralment, ampliant així les possibilitats de la cerca multimodal (Reid, 2024).
 
 Aquesta evolució representa un canvi respecte als cercadors tradicionals, ja que l'usuari no necessita descriure exclusivament amb paraules allò que vol trobar, sinó que pot utilitzar directament la informació visual del seu entorn.
-![Reconeixement visual amb Google Lens](./imatges/google-lent-01.png)
+<p align="center">
+  <img src="imatges/google-lens-01.png" width="500" alt="Identificació d'una planta amb Google Lens">
+</p>
 
-*Figura 1. Reconeixement visual mitjançant Google Lens.*
+*Figura 1. Identificació d'una planta mitjançant el reconeixement visual de Google Lens.*
 
-Font: [Google Lens](https://lens.google/).
+Font: [Google (2023). 8 ways Google Lens can help make your life easier](https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/).
+
 
 
 ### 3.2. Anàlisi de la hibridació dels mitjans
