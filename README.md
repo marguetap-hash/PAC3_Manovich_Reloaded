@@ -118,29 +118,33 @@ En definitiva, Google Lens permet observar com la hibridació dels mitjans trans
 
 ## 6. Bibliografia i webgrafia
 
-### Bibliografia teòrica.
+### Bibliografia teòrica
 
 - Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 
-- Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. Universitat Oberta de Catalunya.
+- Adell Español, F. (2024). *Fonaments i evolució de la multimèdia*. Universitat Oberta de Catalunya. PID_00297587.
 
 - Gea Megías, M. (2022). *Herramientas y metodología crowdsourcing per a la participació i creació col·lectiva de coneixement obert*. Universidad de Granada.
 
 ### Webgrafia: Google Lens
 
-- [Google Lens. Web oficial](https://lens.google/)
+- Google. (s. d.). [Google Lens. Web oficial](https://lens.google/).
 
-- [Google Lens. Funcionament](https://lens.google/howlensworks/)
+- Google. (s. d.). [Google Lens. Funcionament](https://lens.google/howlensworks/).
+
+- Reid, E. (2024, 3 d'octubre). [Ask questions in new ways with AI in Search](https://blog.google/products-and-platforms/products/search/google-search-lens-october-2024-updates/). Google.
+
+- Thompson, Z. (2024, 3 d'octubre). [How to use Google Lens to ask questions out loud about what you see](https://blog.google/products-and-platforms/products/search/google-lens-voice-search/). Google.
 
 ### Webgrafia: CapCut
 
-- [CapCut. Web oficial](https://www.capcut.com/)
+- CapCut. (s. d.). [CapCut. Web oficial](https://www.capcut.com/).
 
-- [CapCut. Edició de vídeo mitjançant text](https://www.capcut.com/resource/edit-video-with-text)
+- CapCut. (s. d.). [CapCut. Edició de vídeo mitjançant text](https://www.capcut.com/resource/edit-video-with-text).
 
 ### Recursos complementaris
 
-- [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca)
+- Creative Commons. (s. d.). [Llicència Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
 
 
 ## 7. Declaració d'ús de la intel·ligència artificial
