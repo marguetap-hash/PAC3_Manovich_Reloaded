@@ -258,17 +258,40 @@ Les figures incorporades en aquest treball corresponen a captures de les demostr
 
 Els recursos gràfics de tercers no queden inclosos en la llicència Creative Commons d'aquest treball.
 
----
 
 ## 7. Declaració d'ús de la intel·ligència artificial
 
-[Pendent de completar segons l'ús real de la IA]
+Per a l'elaboració d'aquesta pràctica he utilitzat puntualment eines d'intel·ligència artificial (Microsoft Copilot i ChatGPT) com a suport per a la generació d'idees inicials, la cerca de fonts documentals i recursos gràfics, així com per a la revisió d'aspectes de redacció i correcció ortogràfica. La idea del projecte, així com el seu disseny, la redacció final i la validació dels continguts, són de creació pròpia.
 
----
 
 ## 8. Llicència
 
-Les aportacions originals sobre les quals l'autora disposa dels drets necessaris es comparteixen sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
+## 8. Llicència
 
-Els materials de tercers mantenen els seus drets i llicències originals.
+© 2026 Marga Padilla Donaire.
+
+Les aportacions originals d'aquest treball sobre les quals l'autora disposa dels drets necessaris es comparteixen sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
+
+[![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/deed.ca)
+
+Aquesta llicència permet compartir, adaptar i reutilitzar els continguts, sempre que es reconegui l'autoria, s'indiquin les modificacions i es faci referència a la llicència.
+
+Aquesta iniciativa s'emmarca en la filosofia de cultura oberta, crowdsourcing i compartició del coneixement proposada en l'enunciat de la PAC3.
+
+### Drets dels recursos gràfics
+
+Les imatges i captures de pantalla de Google Lens i CapCut s'incorporen amb finalitats acadèmiques, d'anàlisi i de comentari dels casos d'hibridació estudiats.
+
+La seva procedència s'indica en els peus de figura corresponents. Aquests materials queden exclosos de la llicència Creative Commons del treball i mantenen els drets dels seus titulars originals.
+
+La seva reproducció queda subjecta a les condicions d'ús originals i al dret de citació quan sigui aplicable.
+
+### Referències
+
+- [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca).
+- [Google Brand Resource Center](https://about.google/brand-resource-center/guidance/).
+- [CapCut. Terms of Service](https://www.capcut.com/clause/terms-of-service).
+- [Llei de propietat intel·lectual. Article 32](https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a32).
+
+
 
