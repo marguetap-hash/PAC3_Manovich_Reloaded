@@ -101,6 +101,13 @@ Seguint la classificació de Manovich, podem identificar dos tipus de tècniques
 La integració d'aquestes tècniques permet establir connexions entre diferents tipus de dades. El programari transforma la informació visual en elements interpretables i els relaciona amb altres continguts disponibles a Internet.
 
 Google Lens exemplifica així el concepte de l'ordinador com a metamitjà, capaç d'integrar i transformar les tècniques pròpies de diferents mitjans dins d'un mateix entorn digital.
+<p align="center">
+  <img src="imatges/google-lens-03.png" width="600" alt="Cerca multimodal amb vídeo i veu mitjançant Google Lens">
+</p>
+
+*Figura 3. Integració del vídeo, la veu i la intel·ligència artificial en la cerca multimodal de Google Lens.*
+
+Font: [Reid, E. (2024). Ask questions in new ways with AI in Search. Google.](https://blog.google/products-and-platforms/products/search/google-search-lens-october-2024-updates/)
 
 ### 3.4. Experimentació i reflexió personal
 
