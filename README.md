@@ -89,13 +89,13 @@ Google Lens exemplifica així el concepte de l'ordinador com a metamitjà, capa�
 
 ### 3.4. Experimentació i reflexió personal
 
-Google Lens ofereix nombroses possibilitats en situacions quotidianes, com ara traduir la carta d'un restaurant durant un viatge, identificar un objecte desconegut o buscar informació sobre una obra d'art.
+Un exemple pràctic que permet observar aquesta hibridació és la traducció de la carta d'un restaurant durant un viatge a l'estranger. En enfocar amb la càmera del mòbil un menú escrit en un idioma desconegut, Google Lens permet visualitzar-ne la traducció directament sobre la imatge original, sense necessitat de transcriure el text ni consultar un diccionari.
 
-La seva aportació més significativa és la transformació de la manera com accedim al coneixement. La cerca d'informació esdevé una experiència més visual, immediata i vinculada al nostre entorn físic.
+El que més em crida l'atenció d'aquesta funcionalitat és com una acció tan quotidiana com fer una fotografia es converteix en una experiència interactiva d'accés a la informació. La fotografia, el llenguatge escrit i la traducció automàtica deixen de funcionar de manera independent.
 
-Tanmateix, aquesta tecnologia també planteja qüestions relacionades amb la privacitat, la fiabilitat dels resultats i la dependència dels algorismes. La interpretació que ofereix el programari no sempre és exacta ni neutral.
+Des del meu punt de vista, aquesta tecnologia facilita l'autonomia de les persones i ajuda a superar barreres lingüístiques. Tanmateix, també em plantejo fins a quin punt podem confiar en les interpretacions del programari, especialment quan es produeixen errors de traducció o de reconeixement visual.
 
-En definitiva, Google Lens permet observar com la hibridació dels mitjans transforma no només les eines digitals, sinó també els nostres hàbits i la manera com interpretem la realitat.
+Considero que Google Lens és un exemple representatiu de com la hibridació dels mitjans pot transformar els nostres hàbits quotidians i la manera com ens relacionem amb l'entorn físic.
 
 
 ## 4. Cas 2: CapCut
