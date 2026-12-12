@@ -190,10 +190,19 @@ En definitiva, CapCut exemplifica com la hibridació dels mitjans transforma els
 
 ## 5. Conclusions
 
-[Pendent de desenvolupar]
+L'anàlisi de Google Lens i CapCut permet observar com els plantejaments de Lev Manovich a *El software toma el mando* (2013) continuen vigents en la cultura digital actual, especialment amb la incorporació de la intel·ligència artificial al programari d'ús quotidià.
+
+Tot i pertànyer a àmbits diferents, les dues aplicacions comparteixen una característica fonamental: la fusió de tècniques i funcionalitats procedents de diferents mitjans. Google Lens transforma la fotografia en una eina de cerca i interpretació de la realitat, mentre que CapCut converteix el llenguatge escrit en una eina de creació i edició audiovisual.
+
+Aquests casos permeten entendre que la hibridació va més enllà de la simple combinació de continguts multimèdia. És la interacció entre els diferents mitjans i les seves tècniques de programari allò que genera noves possibilitats d'expressió, comunicació i accés al coneixement.
+
+Des del meu punt de vista, un dels aspectes més interessants d'aquesta evolució és la democratització de la tecnologia. Activitats que anteriorment requerien coneixements especialitzats, com la traducció o l'edició audiovisual, esdevenen més accessibles per al conjunt de la societat.
+
+Tanmateix, aquesta transformació també planteja nous reptes relacionats amb la fiabilitat de la informació, la privacitat, la dependència tecnològica i l'autenticitat dels processos creatius. Considero que el programari hauria de complementar les capacitats humanes, sense substituir el pensament crític ni la creativitat individual.
+
+En definitiva, Google Lens i CapCut exemplifiquen com el programari no és únicament una eina tecnològica, sinó també un agent de transformació cultural que redefineix la manera com percebem, interpretem i creem la realitat digital. Les aportacions de Manovich constitueixen, per tant, un marc teòric rellevant per comprendre aquesta evolució i els reptes que planteja.
 
 ## 6. Bibliografia i webgrafia
-
 
 ### Bibliografia teòrica
 
