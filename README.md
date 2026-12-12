@@ -56,6 +56,8 @@ Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples conte
 
 ## 3. Cas 1: Google Lens
 
+## 3. Cas 1: Google Lens
+
 ### 3.1. Contextualització i funcionament
 
 ### 3.2. Anàlisi de la hibridació dels mitjans
@@ -64,7 +66,7 @@ Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples conte
 
 ### 3.4. Experimentació i reflexió personal
 
----
+
 
 ## 4. Cas 2: CapCut
 
