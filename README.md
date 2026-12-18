@@ -285,8 +285,6 @@ Per a l'elaboració d'aquesta pràctica he utilitzat puntualment eines d'intel·
 
 ## 8. Llicència
 
-## 8. Llicència
-
 © 2026 Marga Padilla Donaire.
 
 Les aportacions originals d'aquest treball sobre les quals l'autora disposa dels drets necessaris es comparteixen sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca).
