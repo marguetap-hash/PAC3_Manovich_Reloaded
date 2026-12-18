@@ -8,7 +8,6 @@
 **Universitat:** Universitat Oberta de Catalunya (UOC)<br>
 **Curs acadèmic:** 2026-2027
 
----
 
 ## Índex
 
@@ -21,7 +20,6 @@
 7. [Declaració d'ús de la intel·ligència artificial](#7-declaració-dús-de-la-intelligència-artificial)
 8. [Llicència](#8-llicència)
 
----
 
 ## 1. Introducció
 
@@ -33,7 +31,6 @@ El primer transforma la fotografia en una eina interactiva de cerca i interpreta
 
 L'objectiu d'aquest assaig és analitzar com aquestes dues aplicacions exemplifiquen el concepte d'hibridació de Manovich i reflexionar sobre el paper del programari en la transformació dels nostres hàbits, les pràctiques creatives i la cultura digital contemporània.
 
----
 
 ## 2. Marc teòric: la hibridació segons Lev Manovich
 
@@ -56,7 +53,6 @@ La combinació d'aquestes tècniques facilita la creació de mitjans híbrids i 
 
 Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples contemporanis que permeten observar com el programari no només modifica els mitjans existents, sinó que també transforma les seves funcionalitats i la manera com els usuaris interactuen amb els continguts digitals.
 
----
 
 ## 3. Cas 1: Google Lens
 
@@ -134,7 +130,6 @@ Aquest exemple permet comprendre que la hibridació no consisteix simplement a m
 
 Personalment, valoro les possibilitats d'autonomia i accessibilitat que ofereix aquesta tecnologia, tot i que considero imprescindible mantenir una actitud crítica davant dels resultats automàtics.
 
----
 
 ## 4. Cas 2: CapCut
 
@@ -214,8 +209,6 @@ Aquest exemple es relaciona directament amb la teoria de Manovich (2013), ja que
 Personalment, considero que aquestes funcionalitats faciliten l'accés a la creació audiovisual i contribueixen a l'accessibilitat dels continguts. Tanmateix, crec que l'automatització ha de complementar el criteri i la creativitat de l'usuari, no substituir-los.
 
 
----
-
 ## 5. Conclusions
 
 L'anàlisi de Google Lens i CapCut permet observar com els plantejaments de Lev Manovich a *El software toma el mando* (2013) continuen vigents en la cultura digital actual, especialment amb la incorporació de la intel·ligència artificial al programari d'ús quotidià.
@@ -229,8 +222,6 @@ Des del meu punt de vista, un dels aspectes més interessants d'aquesta evoluci�
 Tanmateix, aquesta transformació també planteja nous reptes relacionats amb la fiabilitat de la informació, la privacitat, la dependència tecnològica i l'autenticitat dels processos creatius. Considero que el programari hauria de complementar les capacitats humanes, sense substituir el pensament crític ni la creativitat individual.
 
 En definitiva, Google Lens i CapCut exemplifiquen com el programari no és únicament una eina tecnològica, sinó també un agent de transformació cultural que redefineix la manera com percebem, interpretem i creem la realitat digital. Les aportacions de Manovich constitueixen, per tant, un marc teòric rellevant per comprendre aquesta evolució i els reptes que planteja.
-
----
 
 ## 6. Bibliografia i webgrafia
 
