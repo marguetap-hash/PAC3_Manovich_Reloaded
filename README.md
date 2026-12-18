@@ -118,13 +118,19 @@ Font: [Reid, E. (2024). Ask questions in new ways with AI in Search. Google.](ht
 
 ### 3.4. Experimentació i reflexió personal
 
-Un exemple pràctic hipotètic que permet observar aquesta hibridació és la traducció de la carta d'un restaurant durant un viatge a l'estranger. En enfocar amb la càmera del mòbil un menú escrit en un idioma desconegut, Google Lens permet visualitzar-ne la traducció directament sobre la imatge original, sense necessitat de transcriure el text ni consultar un diccionari (Wang, 2023).
+Per analitzar les possibilitats de Google Lens, plantejo una situació quotidiana: traduir amb la càmera del mòbil una carta de restaurant escrita en anglès.
 
-El que més em crida l'atenció d'aquesta funcionalitat és com una acció tan quotidiana com fer una fotografia es converteix en una experiència interactiva d'accés a la informació. La fotografia, el llenguatge escrit i la traducció automàtica deixen de funcionar de manera independent.
+En aquest exemple, l'aplicació identifica el text de la carta i en mostra la traducció sobre la mateixa imatge, mantenint aproximadament la distribució visual del document original.
 
-Des del meu punt de vista, aquesta tecnologia facilita l'autonomia de les persones i ajuda a superar barreres lingüístiques. Tanmateix, també em plantejo fins a quin punt podem confiar en les interpretacions del programari, especialment quan es produeixen errors de traducció o de reconeixement visual.
+El que més em sorprèn d'aquesta funcionalitat és que no cal passar d'una aplicació de fotografia a un traductor. Les dues funcionalitats s'integren en una mateixa experiència interactiva.
 
-Considero que Google Lens és un exemple representatiu de com la hibridació dels mitjans pot transformar els nostres hàbits quotidians i la manera com ens relacionem amb l'entorn físic.
+Tanmateix, una possible limitació és que la traducció no sempre interpreti correctament les expressions pròpies de la gastronomia. També hi poden influir factors com la il·luminació, la tipografia o la qualitat de la imatge.
+
+Des de la perspectiva de Manovich (2013), considero especialment interessant que la fotografia deixi de ser una representació estàtica de la realitat i es converteixi en una superfície interactiva sobre la qual el programari pot intervenir.
+
+Aquest exemple permet comprendre que la hibridació no consisteix simplement a mostrar una fotografia i un text traduït, sinó a fusionar les seves tècniques per generar una funcionalitat nova.
+
+Personalment, valoro les possibilitats d'autonomia i accessibilitat que ofereix aquesta tecnologia, tot i que considero imprescindible mantenir una actitud crítica davant dels resultats automàtics.
 
 ---
 
@@ -186,17 +192,23 @@ CapCut també permet relacionar aquesta evolució amb el concepte de remescla di
 
 Font: [CapCut. Transcript Editing](https://www.capcut.com/tools/video-transcript-editing).
 
+
 ### 4.4. Experimentació i reflexió personal
 
-Un exemple pràctic hipotètic que permet observar aquesta hibridació és la creació d'un vídeo breu explicant una activitat quotidiana, com preparar una recepta de cuina. Mitjançant CapCut, es poden generar automàticament els subtítols a partir de la veu enregistrada, modificar-ne el color i la tipografia i incorporar animacions sincronitzades amb les paraules (CapCut, s. d.-b).
+Per comprendre les possibilitats d'hibridació de CapCut, plantejo la creació d'un vídeo breu d'uns trenta segons en què una persona explica els passos d'una recepta de cuina.
 
-El que més em crida l'atenció d'aquesta funcionalitat és com una acció tan senzilla com parlar davant de la càmera pot generar simultàniament contingut sonor, textual i visual. Aquests mitjans deixen de funcionar de manera independent i passen a formar part d'un mateix procés creatiu.
+Mitjançant la funció de subtítols automàtics, el programari transforma la veu enregistrada en text sincronitzat amb el vídeo. Posteriorment, permet modificar la tipografia, el color i la posició dels subtítols.
 
-Des del meu punt de vista, aquesta tecnologia facilita considerablement la creació de continguts audiovisuals a persones que no tenen coneixements professionals d'edició. Tanmateix, considero que l'automatització no hauria de substituir la creativitat personal, sinó complementar-la.
+Una funcionalitat especialment interessant és l'edició mitjançant transcripcions. Si el vídeo conté una frase repetida o una explicació innecessària, es pot seleccionar i eliminar el fragment corresponent des del text transcrit.
 
-També em plantejo si l'ús generalitzat de les mateixes plantilles, tipografies i animacions pot provocar que els continguts de les xarxes socials siguin cada vegada més semblants entre ells.
+El que més em sorprèn d'aquest procés és que una operació tan habitual com eliminar paraules d'un document escrit es converteix en una tècnica de muntatge audiovisual.
 
-En definitiva, CapCut exemplifica com la hibridació dels mitjans transforma els processos creatius i redefineix el paper de l'usuari com a productor de continguts digitals.
+Entre les possibles limitacions, destaca la necessitat de revisar els errors de transcripció, especialment quan hi ha soroll ambiental, expressions col·loquials o paraules que el sistema no reconeix correctament.
+
+Aquest exemple es relaciona directament amb la teoria de Manovich (2013), ja que una tècnica pròpia del llenguatge escrit s'aplica a la manipulació del vídeo i del so. Aquesta transferència de tècniques constitueix una evidència d'hibridació que va més enllà de la simple combinació multimèdia.
+
+Personalment, considero que aquestes funcionalitats faciliten l'accés a la creació audiovisual i contribueixen a l'accessibilitat dels continguts. Tanmateix, crec que l'automatització ha de complementar el criteri i la creativitat de l'usuari, no substituir-los.
+
 
 ---
 
