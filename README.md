@@ -70,6 +70,8 @@ L'octubre de 2024, Google va anunciar noves funcionalitats que incorporaven la p
 
 Aquesta evolució representa un canvi respecte als cercadors tradicionals, ja que l'usuari no necessita descriure exclusivament amb paraules allò que vol trobar, sinó que pot utilitzar directament la informació visual del seu entorn.
 
+El 3 d'octubre de 2024, Google va anunciar noves funcionalitats de Google Lens que permeten combinar la cerca visual amb preguntes formulades oralment i, de manera experimental, amb l'anàlisi de vídeo (Reid, 2024). Aquesta evolució reforça el caràcter híbrid de l'aplicació, ja que integra la imatge en moviment, la veu i la intel·ligència artificial en un mateix procés de cerca. Des de la perspectiva de Manovich (2013), representa una evolució de les possibilitats del programari per fusionar tècniques de diferents mitjans i generar noves formes d'interacció.
+
 <p align="center">
   <img src="imatges/google-lens-01.png" width="500" alt="Identificació d'una planta amb Google Lens">
 </p>
@@ -145,6 +147,8 @@ CapCut és una aplicació d'edició audiovisual desenvolupada per ByteDance que 
 Entre les seves funcionalitats destaquen la generació automàtica de subtítols, la traducció de continguts audiovisuals i l'edició de vídeo mitjançant transcripcions. Aquestes eines automatitzen processos que tradicionalment requerien la intervenció manual de l'editor (CapCut, s. d.-b, s. d.-c).
 
 La popularització d'aquest tipus de programari està vinculada a l'expansió de les xarxes socials i a la necessitat de crear continguts audiovisuals de manera ràpida, accessible i atractiva.
+
+L'edició audiovisual mitjançant transcripcions ja apareix documentada en tutorials de CapCut publicats durant el 2024 (Excelerator, 2024). Aquesta funcionalitat permet modificar el contingut audiovisual a partir del text generat automàticament. La seva rellevància com a cas contemporani d'hibridació rau en la transferència de tècniques pròpies de l'edició textual al muntatge audiovisual, fet que transforma la manera tradicional d'interactuar amb el vídeo i el so.
 
 <p align="center">
   <img src="imatges/capcut-01.png" width="800" alt="Interfície d'edició audiovisual de CapCut">
@@ -257,6 +261,9 @@ En definitiva, Google Lens i CapCut exemplifiquen com el programari no és únic
 - CapCut. (s. d.-d). [Transcript Editing](https://www.capcut.com/tools/video-transcript-editing).
 
 - CapCut. (s. d.-e). [Web oficial de CapCut](https://www.capcut.com/).
+
+- Excelerator. (2024, 30 de setembre). [How to Edit Video by Transcript in CapCut Desktop](https://www.youtube.com/watch?v=nABrf7oM7A0) [Vídeo]. YouTube.
+
 
 ### Recursos complementaris
 
