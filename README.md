@@ -62,8 +62,6 @@ Des d'aquesta perspectiva, Google Lens i CapCut constitueixen dos exemples conte
 
 Google Lens és una eina desenvolupada per Google que permet obtenir informació sobre l'entorn a través de la càmera d'un dispositiu mòbil o d'una imatge digital. Mitjançant tècniques de reconeixement visual i intel·ligència artificial, l'aplicació permet identificar objectes, reconèixer plantes, traduir textos i localitzar productes (Wang, 2023).
 
-L'octubre de 2024, Google va anunciar noves funcionalitats que incorporaven la possibilitat de combinar imatges, vídeo i preguntes formulades oralment, ampliant així les possibilitats de la cerca multimodal (Reid, 2024; Thompson, 2024).
-
 Aquesta evolució representa un canvi respecte als cercadors tradicionals, ja que l'usuari no necessita descriure exclusivament amb paraules allò que vol trobar, sinó que pot utilitzar directament la informació visual del seu entorn.
 
 El 3 d'octubre de 2024, Google va anunciar noves funcionalitats de Google Lens que permeten combinar la cerca visual amb preguntes formulades oralment i, de manera experimental, amb l'anàlisi de vídeo (Reid, 2024). Aquesta evolució reforça el caràcter híbrid de l'aplicació, ja que integra la imatge en moviment, la veu i la intel·ligència artificial en un mateix procés de cerca. Des de la perspectiva de Manovich (2013), representa una evolució de les possibilitats del programari per fusionar tècniques de diferents mitjans i generar noves formes d'interacció.
@@ -77,8 +75,6 @@ El 3 d'octubre de 2024, Google va anunciar noves funcionalitats de Google Lens q
 Font: [Wang, L. (2023). 8 ways Google Lens can help make your life easier. Google.](https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/)
 
 ### 3.2. Anàlisi de la hibridació dels mitjans
-
-Des de la perspectiva de Manovich (2013), Google Lens constitueix un exemple d'hibridació perquè fusiona les funcionalitats de diferents mitjans i genera una nova manera d'interactuar amb la informació.
 
 La fotografia, tradicionalment destinada a capturar i representar la realitat, es converteix en una eina de consulta. Al mateix temps, el cercador deixa de dependre exclusivament del llenguatge escrit i incorpora la capacitat d'interpretar continguts visuals.
 
@@ -126,8 +122,6 @@ Tanmateix, una possible limitació és que la traducció no sempre interpreti co
 
 Des de la perspectiva de Manovich (2013), considero especialment interessant que la fotografia deixi de ser una representació estàtica de la realitat i es converteixi en una superfície interactiva sobre la qual el programari pot intervenir.
 
-Aquest exemple permet comprendre que la hibridació no consisteix simplement a mostrar una fotografia i un text traduït, sinó a fusionar les seves tècniques per generar una funcionalitat nova.
-
 Personalment, valoro les possibilitats d'autonomia i accessibilitat que ofereix aquesta tecnologia, tot i que considero imprescindible mantenir una actitud crítica davant dels resultats automàtics.
 
 
@@ -137,13 +131,9 @@ Personalment, valoro les possibilitats d'autonomia i accessibilitat que ofereix 
 
 ### 4.1. Contextualització i funcionament
 
-CapCut és una aplicació d'edició audiovisual desenvolupada per ByteDance que permet crear i modificar vídeos mitjançant una interfície accessible per a usuaris sense coneixements professionals d'edició. El programari integra eines de tractament d'imatges, enregistrament sonor, animació, tipografia i intel·ligència artificial.
+CapCut és una aplicació d'edició audiovisual que permet crear i modificar vídeos mitjançant una interfície que integra imatges, so, text, animacions i efectes visuals. La incorporació de funcionalitats basades en intel·ligència artificial facilita l'automatització de processos tradicionalment manuals, com la generació de subtítols i la transcripció de l'àudio.
 
-Entre les seves funcionalitats destaquen la generació automàtica de subtítols, la traducció de continguts audiovisuals i l'edició de vídeo mitjançant transcripcions. Aquestes eines automatitzen processos que tradicionalment requerien la intervenció manual de l'editor (CapCut, s. d.-b, s. d.-c).
-
-La popularització d'aquest tipus de programari està vinculada a l'expansió de les xarxes socials i a la necessitat de crear continguts audiovisuals de manera ràpida, accessible i atractiva.
-
-L'edició audiovisual mitjançant transcripcions ja apareix documentada en tutorials de CapCut publicats durant el 2024 (Excelerator, 2024). Aquesta funcionalitat permet modificar el contingut audiovisual a partir del text generat automàticament. La seva rellevància com a cas contemporani d'hibridació rau en la transferència de tècniques pròpies de l'edició textual al muntatge audiovisual, fet que transforma la manera tradicional d'interactuar amb el vídeo i el so.
+Una de les funcionalitats més representatives és l'edició de vídeo mitjançant transcripcions, que permet intervenir sobre el contingut audiovisual a partir del text generat automàticament. Aquesta funcionalitat, documentada en tutorials de 2024, exemplifica l'evolució recent de les eines d'edició audiovisual.
 
 <p align="center">
   <img src="imatges/capcut-01.png" width="800" alt="Interfície d'edició audiovisual de CapCut">
@@ -154,8 +144,6 @@ L'edició audiovisual mitjançant transcripcions ja apareix documentada en tutor
 Font: [CapCut. How to Edit Videos with Text](https://www.capcut.com/resource/edit-video-with-text).
 
 ### 4.2. Anàlisi de la hibridació dels mitjans
-
-Des de la perspectiva de Manovich (2013), CapCut constitueix un exemple d'hibridació perquè integra i fusiona tècniques procedents de diferents mitjans, com el cinema, la fotografia, la música, l'escriptura i l'animació.
 
 Un exemple especialment representatiu és la generació automàtica de subtítols. El programari analitza la veu enregistrada, la transforma en text i sincronitza aquest text amb la seqüència audiovisual. A més, permet modificar-ne la tipografia, el color i l'animació, convertint les paraules en elements visuals dinàmics (CapCut, s. d.-b).
 
@@ -194,19 +182,11 @@ Font: [CapCut. Transcript Editing](https://www.capcut.com/tools/video-transcript
 
 ### 4.4. Experimentació i reflexió personal
 
-Per comprendre les possibilitats d'hibridació de CapCut, plantejo la creació d'un vídeo breu d'uns trenta segons en què una persona explica els passos d'una recepta de cuina.
+Per il·lustrar el funcionament de CapCut, plantejo un exemple hipotètic basat en l'elaboració d'un vídeo breu sobre una recepta de cuina. Mitjançant la generació automàtica de subtítols, la narració oral es transformaria en text sincronitzat amb les imatges, facilitant la comprensió del contingut sense necessitat d'escoltar l'àudio.
 
-Mitjançant la funció de subtítols automàtics, el programari transforma la veu enregistrada en text sincronitzat amb el vídeo. Posteriorment, permet modificar la tipografia, el color i la posició dels subtítols.
+Considero que aquesta funcionalitat contribueix a democratitzar la creació audiovisual, ja que facilita l'accés a tècniques d'edició que anteriorment requerien coneixements especialitzats. També afavoreix l'accessibilitat dels continguts digitals.
 
-Una funcionalitat especialment interessant és l'edició mitjançant transcripcions. Si el vídeo conté una frase repetida o una explicació innecessària, es pot seleccionar i eliminar el fragment corresponent des del text transcrit.
-
-El que més em sorprèn d'aquest procés és que una operació tan habitual com eliminar paraules d'un document escrit es converteix en una tècnica de muntatge audiovisual.
-
-Entre les possibles limitacions, destaca la necessitat de revisar els errors de transcripció, especialment quan hi ha soroll ambiental, expressions col·loquials o paraules que el sistema no reconeix correctament.
-
-Aquest exemple es relaciona directament amb la teoria de Manovich (2013), ja que una tècnica pròpia del llenguatge escrit s'aplica a la manipulació del vídeo i del so. Aquesta transferència de tècniques constitueix una evidència d'hibridació que va més enllà de la simple combinació multimèdia.
-
-Personalment, considero que aquestes funcionalitats faciliten l'accés a la creació audiovisual i contribueixen a l'accessibilitat dels continguts. Tanmateix, crec que l'automatització ha de complementar el criteri i la creativitat de l'usuari, no substituir-los.
+Tanmateix, l'automatització presenta limitacions, com els possibles errors de transcripció o l'homogeneïtzació dels resultats creatius. Per aquest motiu, considero que el criteri humà continua sent imprescindible per garantir la qualitat, l'originalitat i la intencionalitat comunicativa del producte final.
 
 
 ## 5. Conclusions
@@ -214,8 +194,6 @@ Personalment, considero que aquestes funcionalitats faciliten l'accés a la crea
 L'anàlisi de Google Lens i CapCut permet observar com els plantejaments de Lev Manovich a *El software toma el mando* (2013) continuen vigents en la cultura digital actual, especialment amb la incorporació de la intel·ligència artificial al programari d'ús quotidià.
 
 Tot i pertànyer a àmbits diferents, les dues aplicacions comparteixen una característica fonamental: la fusió de tècniques i funcionalitats procedents de diferents mitjans. Google Lens transforma la fotografia en una eina de cerca i interpretació de la realitat, mentre que CapCut converteix el llenguatge escrit en una eina de creació i edició audiovisual.
-
-Aquests casos permeten entendre que la hibridació va més enllà de la simple combinació de continguts multimèdia. És la interacció entre els diferents mitjans i les seves tècniques de programari allò que genera noves possibilitats d'expressió, comunicació i accés al coneixement.
 
 Des del meu punt de vista, un dels aspectes més interessants d'aquesta evolució és la democratització de la tecnologia. Activitats que anteriorment requerien coneixements especialitzats, com la traducció o l'edició audiovisual, esdevenen més accessibles per al conjunt de la societat.
 
